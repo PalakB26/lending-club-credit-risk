@@ -1,0 +1,323 @@
+variable,band_order,band,lower_edge,upper_edge,points
+(base points),0,Every loan starts here,,,395.9
+home_ownership,1,MORTGAGE,,,3.8
+home_ownership,2,OWN,,,3.0
+home_ownership,3,RENT,,,0.0
+home_ownership,4,"Small categories (ANY), missing or new",,,0.0
+annual_inc,1,"Below 36,000",,36000.0,0.0
+annual_inc,2,"36,000 to below 40,913.6",36000.0,40913.6015625,0.9
+annual_inc,3,"40,913.6 to below 50,000",40913.6015625,50000.0,2.2
+annual_inc,4,"50,000 to below 56,000",50000.0,56000.0,3.7
+annual_inc,5,"56,000 to below 64,000",56000.0,64000.0,5.0
+annual_inc,6,"64,000 to below 72,000",64000.0,72000.0,6.1
+annual_inc,7,"72,000 and above",72000.0,,7.0
+annual_inc,8,Missing,,,0.0
+purpose,1,credit_card,,,26.1
+purpose,2,home_improvement,,,21.4
+purpose,3,major_purchase,,,21.4
+purpose,4,debt_consolidation,,,21.4
+purpose,5,other,,,16.1
+purpose,6,medical,,,11.3
+purpose,7,small_business,,,0.0
+purpose,8,"Small categories (car, house, moving, renewable_energy, vacation, wedding), missing or new",,,17.0
+dti,1,Below 10.58,,10.579999923706055,11.2
+dti,2,10.58 to below 12.74,10.579999923706055,12.739999771118164,10.1
+dti,3,12.74 to below 13.44,12.739999771118164,13.4399995803833,9.9
+dti,4,13.44 to below 14.79,13.4399995803833,14.789999961853027,9.3
+dti,5,14.79 to below 15.48,14.789999961853027,15.479999542236328,8.9
+dti,6,15.48 to below 16.77,15.479999542236328,16.770000457763672,8.3
+dti,7,16.77 to below 18.15,16.770000457763672,18.149999618530273,7.6
+dti,8,18.15 to below 19.62,18.149999618530273,19.6200008392334,6.6
+dti,9,19.62 to below 21.18,19.6200008392334,21.18000030517578,5.9
+dti,10,21.18 to below 23.84,21.18000030517578,23.84000015258789,4.2
+dti,11,23.84 to below 24.84,23.84000015258789,24.84000015258789,3.9
+dti,12,24.84 to below 25.95,24.84000015258789,25.950000762939453,2.8
+dti,13,25.95 to below 30,25.950000762939453,30.0,1.6
+dti,14,30 to below 32.53,30.0,32.529998779296875,1.1
+dti,15,32.53 and above,32.529998779296875,,0.0
+dti,16,Missing,,,0.0
+delinq_2yrs,1,Below 2,,2.0,3.5
+delinq_2yrs,2,2 to below 3,2.0,3.0,0.3
+delinq_2yrs,3,3 and above,3.0,,0.0
+delinq_2yrs,4,Missing,,,0.0
+inq_last_6mths,1,Below 1,,1.0,14.2
+inq_last_6mths,2,1 to below 2,1.0,2.0,13.7
+inq_last_6mths,3,2 to below 3,2.0,3.0,10.4
+inq_last_6mths,4,3 to below 4,3.0,4.0,9.4
+inq_last_6mths,5,4 to below 6,4.0,6.0,6.2
+inq_last_6mths,6,6 and above,6.0,,0.0
+inq_last_6mths,7,Missing,,,0.0
+mths_since_last_delinq,1,Below 4,,4.0,0.0
+mths_since_last_delinq,2,4 to below 6,4.0,6.0,0.4
+mths_since_last_delinq,3,6 to below 8,6.0,8.0,0.7
+mths_since_last_delinq,4,8 to below 11,8.0,11.0,2.9
+mths_since_last_delinq,5,11 to below 15,11.0,15.0,4.6
+mths_since_last_delinq,6,15 to below 17,15.0,17.0,5.6
+mths_since_last_delinq,7,17 to below 23,17.0,23.0,6.2
+mths_since_last_delinq,8,23 to below 31,23.0,31.0,6.4
+mths_since_last_delinq,9,31 to below 33,31.0,33.0,6.6
+mths_since_last_delinq,10,33 to below 35,33.0,35.0,6.7
+mths_since_last_delinq,11,35 and above,35.0,,7.6
+mths_since_last_delinq,12,Missing,,,6.6
+mths_since_last_record,1,Below 58,,58.0,4.2
+mths_since_last_record,2,58 to below 69,58.0,69.0,3.4
+mths_since_last_record,3,69 to below 85,69.0,85.0,0.6
+mths_since_last_record,4,85 and above,85.0,,0.0
+mths_since_last_record,5,Missing,,,0.6
+pub_rec,1,Below 2,,2.0,0.9
+pub_rec,2,2 and above,2.0,,0.0
+pub_rec,3,Missing,,,0.0
+revol_bal,1,"Below 1,621",,1621.0,0.0
+revol_bal,2,"1,621 to below 2,635",1621.0,2635.0,3.7
+revol_bal,3,"2,635 and above",2635.0,,7.3
+revol_bal,4,Missing,,,0.0
+revol_util,1,Below 64.3,,64.30000305175781,4.7
+revol_util,2,64.3 to below 73,64.30000305175781,73.0,4.4
+revol_util,3,73 to below 83.6,73.0,83.5999984741211,3.3
+revol_util,4,83.6 to below 86.7,83.5999984741211,86.69999694824219,3.1
+revol_util,5,86.7 to below 90.2,86.69999694824219,90.19999694824219,0.9
+revol_util,6,90.2 to below 94.3,90.19999694824219,94.30000305175781,0.6
+revol_util,7,94.3 and above,94.30000305175781,,0.0
+revol_util,8,Missing,,,0.0
+total_acc,1,Below 22,,22.0,0.0
+total_acc,2,22 to below 23,22.0,23.0,0.7
+total_acc,3,23 to below 24,23.0,24.0,1.3
+total_acc,4,24 to below 26,24.0,26.0,1.4
+total_acc,5,26 to below 33,26.0,33.0,2.0
+total_acc,6,33 to below 36,33.0,36.0,2.5
+total_acc,7,36 and above,36.0,,3.1
+total_acc,8,Missing,,,0.0
+mths_since_last_major_derog,1,Below 59,,59.0,1.1
+mths_since_last_major_derog,2,59 to below 61,59.0,61.0,0.6
+mths_since_last_major_derog,3,61 and above,61.0,,0.0
+mths_since_last_major_derog,4,Missing,,,1.1
+total_rev_hi_lim,1,"Below 4,600",,4600.0,0.0
+total_rev_hi_lim,2,"4,600 to below 6,100",4600.0,6100.0,0.9
+total_rev_hi_lim,3,"6,100 to below 7,400",6100.0,7400.0,1.5
+total_rev_hi_lim,4,"7,400 to below 16,500",7400.0,16500.0,1.9
+total_rev_hi_lim,5,"16,500 to below 17,600",16500.0,17600.0,2.4
+total_rev_hi_lim,6,"17,600 to below 58,600",17600.0,58600.0,2.7
+total_rev_hi_lim,7,"58,600 to below 90,700",58600.0,90700.0,2.9
+total_rev_hi_lim,8,"90,700 and above",90700.0,,3.8
+total_rev_hi_lim,9,Missing,,,0.0
+acc_open_past_24mths,1,Below 2,,2.0,15.5
+acc_open_past_24mths,2,2 to below 3,2.0,3.0,14.5
+acc_open_past_24mths,3,3 to below 4,3.0,4.0,11.6
+acc_open_past_24mths,4,4 to below 5,4.0,5.0,9.4
+acc_open_past_24mths,5,5 to below 6,5.0,6.0,8.3
+acc_open_past_24mths,6,6 to below 7,6.0,7.0,6.6
+acc_open_past_24mths,7,7 to below 8,7.0,8.0,6.1
+acc_open_past_24mths,8,8 to below 9,8.0,9.0,3.1
+acc_open_past_24mths,9,9 to below 10,9.0,10.0,2.2
+acc_open_past_24mths,10,10 and above,10.0,,0.0
+acc_open_past_24mths,11,Missing,,,0.0
+avg_cur_bal,1,"Below 11,081",,11081.0,0.0
+avg_cur_bal,2,"11,081 to below 21,833",11081.0,21833.0,1.1
+avg_cur_bal,3,"21,833 to below 27,628",21833.0,27628.0,1.8
+avg_cur_bal,4,"27,628 to below 49,183",27628.0,49183.0,2.5
+avg_cur_bal,5,"49,183 and above",49183.0,,3.4
+avg_cur_bal,6,Missing,,,0.0
+bc_open_to_buy,1,Below 102,,102.0,0.0
+bc_open_to_buy,2,102 to below 327,102.0,327.0,2.8
+bc_open_to_buy,3,327 to below 800,327.0,800.0,3.3
+bc_open_to_buy,4,"800 to below 1,413",800.0,1413.0,4.5
+bc_open_to_buy,5,"1,413 to below 2,218",1413.0,2218.0,4.9
+bc_open_to_buy,6,"2,218 to below 2,531",2218.0,2531.0,6.0
+bc_open_to_buy,7,"2,531 to below 4,100",2531.0,4100.0,6.7
+bc_open_to_buy,8,"4,100 to below 5,207",4100.0,5207.0,7.5
+bc_open_to_buy,9,"5,207 to below 5,877",5207.0,5877.0,8.4
+bc_open_to_buy,10,"5,877 to below 8,629",5877.0,8629.0,8.8
+bc_open_to_buy,11,"8,629 to below 11,433",8629.0,11433.0,9.5
+bc_open_to_buy,12,"11,433 to below 13,323",11433.0,13323.0,10.0
+bc_open_to_buy,13,"13,323 to below 29,998",13323.0,29998.0,10.6
+bc_open_to_buy,14,"29,998 to below 42,408",29998.0,42408.0,13.2
+bc_open_to_buy,15,"42,408 and above",42408.0,,14.0
+bc_open_to_buy,16,Missing,,,0.0
+bc_util,1,Below 94.6,,94.5999984741211,4.9
+bc_util,2,94.6 to below 96.2,94.5999984741211,96.19999694824219,4.3
+bc_util,3,96.2 to below 97.7,96.19999694824219,97.69999694824219,2.8
+bc_util,4,97.7 to below 99.2,97.69999694824219,99.19999694824219,1.9
+bc_util,5,99.2 and above,99.19999694824219,,0.0
+bc_util,6,Missing,,,3.1
+mo_sin_old_il_acct,1,Below 23,,23.0,0.0
+mo_sin_old_il_acct,2,23 to below 53,23.0,53.0,1.8
+mo_sin_old_il_acct,3,53 to below 65,53.0,65.0,3.3
+mo_sin_old_il_acct,4,65 to below 89,65.0,89.0,4.0
+mo_sin_old_il_acct,5,89 and above,89.0,,4.5
+mo_sin_old_il_acct,6,Missing,,,0.0
+mo_sin_old_rev_tl_op,1,Below 51,,51.0,0.0
+mo_sin_old_rev_tl_op,2,51 to below 79,51.0,79.0,2.0
+mo_sin_old_rev_tl_op,3,79 to below 94,79.0,94.0,2.8
+mo_sin_old_rev_tl_op,4,94 to below 145,94.0,145.0,3.3
+mo_sin_old_rev_tl_op,5,145 to below 216,145.0,216.0,3.9
+mo_sin_old_rev_tl_op,6,216 to below 226,216.0,226.0,4.2
+mo_sin_old_rev_tl_op,7,226 to below 238,226.0,238.0,6.1
+mo_sin_old_rev_tl_op,8,238 and above,238.0,,6.4
+mo_sin_old_rev_tl_op,9,Missing,,,0.0
+mo_sin_rcnt_tl,1,Below 5,,5.0,0.0
+mo_sin_rcnt_tl,2,5 to below 14,5.0,14.0,1.5
+mo_sin_rcnt_tl,3,14 to below 18,14.0,18.0,2.9
+mo_sin_rcnt_tl,4,18 and above,18.0,,3.1
+mo_sin_rcnt_tl,5,Missing,,,0.0
+mort_acc,1,Below 1,,1.0,0.0
+mort_acc,2,1 to below 2,1.0,2.0,0.6
+mort_acc,3,2 to below 8,2.0,8.0,1.0
+mort_acc,4,8 to below 9,8.0,9.0,1.5
+mort_acc,5,9 and above,9.0,,2.2
+mort_acc,6,Missing,,,0.0
+mths_since_recent_bc,1,Below 3,,3.0,0.0
+mths_since_recent_bc,2,3 to below 4,3.0,4.0,2.1
+mths_since_recent_bc,3,4 to below 16,4.0,16.0,3.6
+mths_since_recent_bc,4,16 to below 17,16.0,17.0,4.0
+mths_since_recent_bc,5,17 to below 34,17.0,34.0,4.3
+mths_since_recent_bc,6,34 to below 39,34.0,39.0,5.5
+mths_since_recent_bc,7,39 to below 56,39.0,56.0,7.0
+mths_since_recent_bc,8,56 to below 67,56.0,67.0,7.5
+mths_since_recent_bc,9,67 to below 78,67.0,78.0,8.4
+mths_since_recent_bc,10,78 and above,78.0,,9.1
+mths_since_recent_bc,11,Missing,,,0.0
+mths_since_recent_inq,1,Below 2,,2.0,0.0
+mths_since_recent_inq,2,2 to below 3,2.0,3.0,3.0
+mths_since_recent_inq,3,3 to below 5,3.0,5.0,3.7
+mths_since_recent_inq,4,5 to below 7,5.0,7.0,4.5
+mths_since_recent_inq,5,7 to below 9,7.0,9.0,5.1
+mths_since_recent_inq,6,9 to below 11,9.0,11.0,5.4
+mths_since_recent_inq,7,11 to below 17,11.0,17.0,5.9
+mths_since_recent_inq,8,17 to below 20,17.0,20.0,6.1
+mths_since_recent_inq,9,20 to below 23,20.0,23.0,7.4
+mths_since_recent_inq,10,23 to below 24,23.0,24.0,8.3
+mths_since_recent_inq,11,24 and above,24.0,,8.5
+mths_since_recent_inq,12,Missing,,,8.5
+mths_since_recent_revol_delinq,1,Below 29,,29.0,0.0
+mths_since_recent_revol_delinq,2,29 to below 63,29.0,63.0,0.1
+mths_since_recent_revol_delinq,3,63 to below 74,63.0,74.0,0.4
+mths_since_recent_revol_delinq,4,74 and above,74.0,,1.5
+mths_since_recent_revol_delinq,5,Missing,,,0.0
+num_accts_ever_120_pd,1,Below 1,,1.0,0.4
+num_accts_ever_120_pd,2,1 and above,1.0,,0.0
+num_accts_ever_120_pd,3,Missing,,,0.0
+num_actv_bc_tl,1,Below 3,,3.0,4.2
+num_actv_bc_tl,2,3 to below 5,3.0,5.0,3.4
+num_actv_bc_tl,3,5 to below 6,5.0,6.0,2.5
+num_actv_bc_tl,4,6 to below 8,6.0,8.0,2.2
+num_actv_bc_tl,5,8 to below 9,8.0,9.0,1.1
+num_actv_bc_tl,6,9 to below 12,9.0,12.0,0.7
+num_actv_bc_tl,7,12 and above,12.0,,0.0
+num_actv_bc_tl,8,Missing,,,0.0
+num_il_tl,1,Below 7,,7.0,0.0
+num_il_tl,2,7 to below 9,7.0,9.0,0.2
+num_il_tl,3,9 to below 10,9.0,10.0,1.1
+num_il_tl,4,10 to below 13,10.0,13.0,1.3
+num_il_tl,5,13 and above,13.0,,2.1
+num_il_tl,6,Missing,,,0.0
+num_op_rev_tl,1,Below 5,,5.0,0.2
+num_op_rev_tl,2,5 and above,5.0,,0.0
+num_op_rev_tl,3,Missing,,,0.0
+num_rev_accts,1,Below 6,,6.0,0.0
+num_rev_accts,2,6 to below 7,6.0,7.0,0.2
+num_rev_accts,3,7 to below 9,7.0,9.0,0.4
+num_rev_accts,4,9 to below 11,9.0,11.0,0.5
+num_rev_accts,5,11 to below 22,11.0,22.0,0.6
+num_rev_accts,6,22 to below 26,22.0,26.0,0.9
+num_rev_accts,7,26 and above,26.0,,1.1
+num_rev_accts,8,Missing,,,0.0
+num_rev_tl_bal_gt_0,1,Below 4,,4.0,5.6
+num_rev_tl_bal_gt_0,2,4 to below 5,4.0,5.0,5.4
+num_rev_tl_bal_gt_0,3,5 to below 6,5.0,6.0,4.6
+num_rev_tl_bal_gt_0,4,6 to below 8,6.0,8.0,3.7
+num_rev_tl_bal_gt_0,5,8 to below 11,8.0,11.0,2.6
+num_rev_tl_bal_gt_0,6,11 and above,11.0,,0.0
+num_rev_tl_bal_gt_0,7,Missing,,,0.0
+num_sats,1,Below 9,,9.0,0.1
+num_sats,2,9 and above,9.0,,0.0
+num_sats,3,Missing,,,0.0
+num_tl_op_past_12m,1,Below 2,,2.0,17.1
+num_tl_op_past_12m,2,2 to below 3,2.0,3.0,15.3
+num_tl_op_past_12m,3,3 to below 4,3.0,4.0,13.9
+num_tl_op_past_12m,4,4 to below 5,4.0,5.0,11.4
+num_tl_op_past_12m,5,5 to below 6,5.0,6.0,10.8
+num_tl_op_past_12m,6,6 to below 8,6.0,8.0,9.0
+num_tl_op_past_12m,7,8 to below 9,8.0,9.0,6.1
+num_tl_op_past_12m,8,9 to below 10,9.0,10.0,5.3
+num_tl_op_past_12m,9,10 and above,10.0,,0.0
+num_tl_op_past_12m,10,Missing,,,0.0
+percent_bc_gt_75,1,Below 14.3,,14.300000190734863,3.1
+percent_bc_gt_75,2,14.3 to below 16.7,14.300000190734863,16.700000762939453,2.4
+percent_bc_gt_75,3,16.7 to below 28.6,16.700000762939453,28.600000381469727,2.0
+percent_bc_gt_75,4,28.6 to below 33.3,28.600000381469727,33.29999923706055,1.5
+percent_bc_gt_75,5,33.3 to below 37.5,33.29999923706055,37.5,1.3
+percent_bc_gt_75,6,37.5 to below 55.6,37.5,55.599998474121094,0.5
+percent_bc_gt_75,7,55.6 and above,55.599998474121094,,0.0
+percent_bc_gt_75,8,Missing,,,1.6
+pub_rec_bankruptcies,1,Below 2,,2.0,0.5
+pub_rec_bankruptcies,2,2 and above,2.0,,0.0
+pub_rec_bankruptcies,3,Missing,,,0.0
+tot_hi_cred_lim,1,"Below 33,900",,33900.0,0.0
+tot_hi_cred_lim,2,"33,900 to below 154,175",33900.0,154175.0,0.7
+tot_hi_cred_lim,3,"154,175 to below 207,982",154175.0,207982.0,2.5
+tot_hi_cred_lim,4,"207,982 to below 248,853",207982.0,248853.0,3.4
+tot_hi_cred_lim,5,"248,853 and above",248853.0,,3.8
+tot_hi_cred_lim,6,Missing,,,0.0
+total_bc_limit,1,"Below 1,800",,1800.0,0.0
+total_bc_limit,2,"1,800 to below 2,700",1800.0,2700.0,0.3
+total_bc_limit,3,"2,700 to below 3,500",2700.0,3500.0,1.6
+total_bc_limit,4,"3,500 to below 4,200",3500.0,4200.0,2.2
+total_bc_limit,5,"4,200 to below 10,500",4200.0,10500.0,2.6
+total_bc_limit,6,"10,500 and above",10500.0,,3.1
+total_bc_limit,7,Missing,,,0.0
+total_il_high_credit_limit,1,"Below 7,739",,7739.0,0.0
+total_il_high_credit_limit,2,"7,739 to below 10,000",7739.0,10000.0,0.1
+total_il_high_credit_limit,3,"10,000 to below 21,767",10000.0,21767.0,0.4
+total_il_high_credit_limit,4,"21,767 to below 23,390",21767.0,23390.0,1.0
+total_il_high_credit_limit,5,"23,390 and above",23390.0,,1.3
+total_il_high_credit_limit,6,Missing,,,0.0
+credit_score,1,Below 665,,665.0,0.0
+credit_score,2,665 to below 670,665.0,670.0,0.9
+credit_score,3,670 to below 675,670.0,675.0,1.1
+credit_score,4,675 to below 680,675.0,680.0,1.6
+credit_score,5,680 to below 685,680.0,685.0,1.9
+credit_score,6,685 to below 690,685.0,690.0,2.6
+credit_score,7,690 to below 700,690.0,700.0,5.1
+credit_score,8,700 to below 705,700.0,705.0,8.0
+credit_score,9,705 to below 710,705.0,710.0,9.7
+credit_score,10,710 to below 715,710.0,715.0,11.2
+credit_score,11,715 to below 720,715.0,720.0,12.8
+credit_score,12,720 to below 730,720.0,730.0,15.3
+credit_score,13,730 to below 740,730.0,740.0,18.4
+credit_score,14,740 to below 750,740.0,750.0,20.3
+credit_score,15,750 to below 770,750.0,770.0,21.8
+credit_score,16,770 and above,770.0,,23.8
+credit_score,17,Missing,,,0.0
+emp_length_years,1,Below -0,,-9.999999747378752e-06,0.0
+emp_length_years,2,-0 to below 1,-9.999999747378752e-06,1.0,7.0
+emp_length_years,3,1 and above,1.0,,8.3
+emp_length_years,4,Missing,,,0.0
+loan_to_income_pct,1,Below 4.29,,4.289999961853027,25.1
+loan_to_income_pct,2,4.29 to below 7.14,4.289999961853027,7.139999866485596,18.4
+loan_to_income_pct,3,7.14 to below 9.17,7.139999866485596,9.170000076293945,16.5
+loan_to_income_pct,4,9.17 to below 10,9.170000076293945,10.0,15.8
+loan_to_income_pct,5,10 to below 11.76,10.0,11.760000228881836,15.6
+loan_to_income_pct,6,11.76 to below 13.33,11.760000228881836,13.329999923706055,15.3
+loan_to_income_pct,7,13.33 to below 15,13.329999923706055,15.0,14.8
+loan_to_income_pct,8,15 to below 16,15.0,16.0,13.9
+loan_to_income_pct,9,16 to below 16.67,16.0,16.670000076293945,13.0
+loan_to_income_pct,10,16.67 to below 20,16.670000076293945,20.0,12.9
+loan_to_income_pct,11,20 to below 22.22,20.0,22.219999313354492,11.9
+loan_to_income_pct,12,22.22 to below 24.19,22.219999313354492,24.190000534057617,11.1
+loan_to_income_pct,13,24.19 to below 25.26,24.190000534057617,25.260000228881836,9.6
+loan_to_income_pct,14,25.26 to below 26.67,25.260000228881836,26.670000076293945,9.4
+loan_to_income_pct,15,26.67 to below 28,26.670000076293945,28.0,8.3
+loan_to_income_pct,16,28 to below 29.63,28.0,29.6299991607666,6.4
+loan_to_income_pct,17,29.63 to below 31.25,29.6299991607666,31.25,5.7
+loan_to_income_pct,18,31.25 to below 33.33,31.25,33.33000183105469,4.7
+loan_to_income_pct,19,33.33 to below 35,33.33000183105469,35.0,3.9
+loan_to_income_pct,20,35 to below 37.5,35.0,37.5,2.5
+loan_to_income_pct,21,37.5 to below 41.88,37.5,41.880001068115234,0.7
+loan_to_income_pct,22,41.88 and above,41.880001068115234,,0.0
+loan_to_income_pct,23,Missing,,,0.0
+revol_bal_to_income_pct,1,Below 40.07,,40.06999969482422,4.0
+revol_bal_to_income_pct,2,40.07 to below 44.33,40.06999969482422,44.33000183105469,3.6
+revol_bal_to_income_pct,3,44.33 to below 50.33,44.33000183105469,50.33000183105469,3.3
+revol_bal_to_income_pct,4,50.33 to below 60.88,50.33000183105469,60.880001068115234,1.5
+revol_bal_to_income_pct,5,60.88 and above,60.880001068115234,,0.0
+revol_bal_to_income_pct,6,Missing,,,0.0

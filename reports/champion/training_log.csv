@@ -1,0 +1,4 @@
+fit,inputs,rows_fit,rows_early_stop,early_stop_window,trees,rows_final_fit
+"Contest: Boosted scorecard, scorecard inputs",15,172377,40595,2014-Q3,425,212972
+"Contest: Boosted scorecard, all inputs",55,172377,40595,2014-Q3,704,212972
+"Champion: Boosted scorecard, all inputs",42,212972,50020,2014-Q4,656,262992

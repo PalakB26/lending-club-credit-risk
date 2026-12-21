@@ -1,4 +1,8 @@
-duckdb>=1.1
-matplotlib>=3.7
-numpy>=1.25
-pytest>=8.0
+# Exact versions the figures in the README were produced with.
+# Boosted-tree results can shift slightly under other versions.
+duckdb==2.0.0
+matplotlib==3.11.2
+numpy==2.4.6
+pytest==9.1.1
+scikit-learn==1.7.0
+xgboost==3.2.0

@@ -1,0 +1,7 @@
+sample,ranker,loans,bad_rate_pct,predicted_bad_rate_pct,distinct_values,auc,gini,ks
+train,Scorecard,262992,13.19,13.19,132,0.6632,0.3264,0.2337
+train,LendingClub sub-grade,262992,13.19,,35,0.656,0.3119,0.2299
+train,LendingClub grade,262992,13.19,,7,0.6458,0.2917,0.2299
+test,Scorecard,283026,14.89,13.36,131,0.669,0.338,0.2441
+test,LendingClub sub-grade,283026,14.89,,35,0.6787,0.3573,0.2619
+test,LendingClub grade,283026,14.89,,7,0.6675,0.3351,0.2616

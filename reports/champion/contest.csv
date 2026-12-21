@@ -1,0 +1,7 @@
+validation_rank,test_rank,model,role,inputs,how_it_explains,loans_fit,loans_validation,loans_test,gini_fit,gini_validation,gini_test,ks_validation,ks_test
+1,1,"Boosted scorecard, all inputs",Champion,55,Points table,212972,50020,283026,0.3622,0.3513,0.365,0.2542,0.2647
+2,2,"Boosted scorecard, scorecard inputs",Challenger,15,Points table,212972,50020,283026,0.3427,0.3333,0.3499,0.2382,0.2517
+3,3,Scorecard,Challenger,15,Points table,212972,50020,283026,0.3334,0.3273,0.3434,0.2336,0.2479
+4,4,Plain logistic regression,Challenger,15,One coefficient per input,212972,50020,283026,0.3189,0.3248,0.3401,0.2347,0.2464
+5,5,Shallow decision tree,Challenger,55,16 rules,212972,50020,283026,0.2576,0.2369,0.2542,0.1757,0.1886
+6,6,Credit score alone,Challenger,1,One input in bands,212972,50020,283026,0.1846,0.184,0.1964,0.1452,0.1518

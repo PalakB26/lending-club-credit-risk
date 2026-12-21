@@ -1,0 +1,9 @@
+parameter,value
+base_score,600.0
+base_odds_good_to_bad,20.0
+points_to_double_odds,20.0
+factor,28.85390081777927
+offset,513.5614381022527
+intercept,-1.8873751149916624
+inputs,14.0
+points_shared_per_input,40.57282660544049

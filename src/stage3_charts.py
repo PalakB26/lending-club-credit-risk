@@ -68,7 +68,8 @@ def style_panel(ax, label: str, percent: bool = False) -> None:
         )
 
 
-def rounded_columns(ax, xs, heights, max_width_pt: float = 18.0, radius_pt: float = 3.0) -> None:
+def rounded_columns(ax, xs, heights, max_width_pt: float = 18.0, radius_pt: float = 3.0,
+                    color: str = SERIES) -> None:
     """Columns with a rounded top and a square base, at most max_width_pt wide.
 
     Drawn in pixel coordinates so the corner radius is the same on every bar.
@@ -98,7 +99,7 @@ def rounded_columns(ax, xs, heights, max_width_pt: float = 18.0, radius_pt: floa
                 MplPath.LINETO, MplPath.CURVE3, MplPath.CURVE3, MplPath.LINETO, MplPath.CLOSEPOLY,
             ],
         )
-        fig.add_artist(PathPatch(path, transform=IdentityTransform(), facecolor=SERIES, edgecolor="none"))
+        fig.add_artist(PathPatch(path, transform=IdentityTransform(), facecolor=color, edgecolor="none"))
 
 
 def label_points(ax, xs, ys, texts, dy: float = 7) -> None:

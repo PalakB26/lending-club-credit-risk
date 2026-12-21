@@ -1,0 +1,7 @@
+step,filter,rows_left,rows_dropped
+0,Raw file,2260701,
+1,Drop summary rows (non-numeric id),2260668,33
+2,Keep 36-month loans,1609754,650914
+3,Keep issue years 2007-2015,621169,988585
+4,Drop policy-exception loans,618731,2438
+5,Drop loans still open,618584,147

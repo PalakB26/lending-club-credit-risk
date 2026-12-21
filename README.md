@@ -39,6 +39,19 @@ Ranking quality is measured by Gini: 0 is a random ranking and 1 a perfect one.
 
 ## Results
 
+### The 2015 loans in dollars
+
+These are the loans the policy is tested on. A typical loan was about $12,800.
+
+| | 2015 loans | Per $100 lent |
+|---|---|---|
+| Amount lent | $3,624M | |
+| Profit: payments received, minus the amount lent and collection fees | $230M | $6.35 |
+| Cost of funds at an assumed 4% a year | $185M | $5.10 |
+| Net profit after the cost of funds | $45M | $1.25 |
+
+Lending looks comfortably profitable until the lender's own cost of money is counted. After that the margin is thin, and that is where a cut-off starts to matter.
+
 ### 1. The score ranks risk slightly better than LendingClub's sub-grade
 
 ![Gini of the champion and the simple scorecard against LendingClub's grading](reports/figures/gini_comparison.png)
@@ -62,21 +75,43 @@ The cut-off is priced twice, as two separate analyses.
 | Assumptions | None | Cost of funds of 4% a year |
 | Cut-off, chosen on 2013-2014 loans | Score 519 or higher | Score 537 or higher |
 | 2015 loans declined | 575 (0.2%) | 10,520 (3.7%) |
-| Added on 2015 loans | $0.4M on $230.3M | $6.8M on $45.4M |
+| Share of declined loans that went bad | 45% | 36% |
+| What each declined loan lost, on average | $626 | $643 |
+| 2015 result without the cut-off | $230.3M | $45.4M |
+| 2015 result with the cut-off | $230.6M | $52.2M |
+| **Added by the cut-off** | **$0.4M** | **$6.8M** |
 
-- **On profit alone there is almost nothing to decline.** LendingClub charges riskier borrowers more, and that covers their losses.
-- **Once the lender's cost of funds is counted, the cut-off lifts 2015 net profit by 15%.** The loans it declines went bad 36% of the time, against 14% for the rest.
-- **A cut-off by LendingClub's own grade adds almost nothing** in either analysis, because the grade already sets the price.
-
-![The cut-off and its value at each cost of funds](reports/figures/cost_of_funds.png)
+- **On profit alone there is almost nothing to decline.** LendingClub charges riskier borrowers more, and that covers their losses. Declining 575 loans adds $0.4M to a profit of $230M.
+- **Once the cost of funds is counted, the cut-off lifts 2015 net profit by 15%.** The 10,520 declined loans were $112M of lending. They paid back $1.3M less than was lent and cost $5.4M to fund, a loss of $6.8M. The approved loans made $191 each.
+- **Which score sets the line matters.** In Analysis 2 the champion's cut-off adds $6.8M, the simple scorecard's $3.3M, and a cut-off by LendingClub's own sub-grade $0.03M. The grade already sets the interest rate, so the risk it measures is already paid for.
 
 ### 3. The ranking holds on 2015; the level does not
 
 - **The ranking held.** The champion's Gini is as high on 2015 loans as on the loans it was built on, and all six candidate models finished in the same order.
 - **The predicted bad rate was too low:** 13.6% predicted for 2015 against 14.9% actual. The 2015 borrowers looked the same on paper and defaulted more.
-- **Both cut-offs paid in every quarter of 2015, but both were too lenient.** With hindsight, the best lines were 535 and 555, not 519 and 537.
+- **Both cut-offs paid in every quarter of 2015, but both were too lenient.** In Analysis 2 the line chosen in advance earned $6.8M. The best line with hindsight, 555, would have earned $15.8M, so $9M was left on the table.
+- **In a worse year the cut-off alone is not enough.** With 25% more bad loans, the 537 line would be worth $13.0M, but the year would still lose $11.7M after funding costs.
 
-A lender could trust the score's ranking for longer than its predicted bad rates, and should review the cut-off as outcomes arrive.
+### What a lender should decide
+
+**Which score to use.** The champion. It is as explainable as the simple scorecard and its cut-off was worth $3.5M more on 2015 loans.
+
+**Where to set the line.** That depends on what the lender pays for money:
+
+| If money costs the lender | Approve at a score of | 2015 loans declined | 2015 net profit, without and with the cut-off |
+|---|---|---|---|
+| Nothing to 1% a year | 519 or higher | 0.2% | No real difference ($0.4M) |
+| 2% | 530 or higher | 1.4% | $137.8M to $140.1M |
+| 3% | 536 or higher | 3.3% | $91.6M to $96.8M |
+| 4% | 537 or higher | 3.7% | $45.4M to $52.2M |
+| 5% | 546 or higher | 10.0% | -$0.8M to $15.4M |
+| 6% | 550 or higher | 14.4% | -$47.0M to -$21.7M |
+
+A lender with cheap money should approve nearly everyone LendingClub approved. At 5% the cut-off is the difference between a small loss and a $15M profit.
+
+![The cut-off and its value at each cost of funds](reports/figures/cost_of_funds.png)
+
+**How often to revisit it.** Every time a new quarter of outcomes comes in. The score's ranking can be trusted for longer than its predicted bad rates, and 2015 needed a stricter line than 2013-2014 suggested.
 
 ## Limits
 

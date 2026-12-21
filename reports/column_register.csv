@@ -1,0 +1,152 @@
+position,column,label,use_in_model,dtype,missing_is_informative,fill_pct_train,fill_pct_test,n_distinct,gini_alone,reason
+1,id,unusable,no,number,no,100.0,100.0,546018,,"Identifier; kept as the row key, never as an input"
+2,member_id,unusable,no,text,no,0.0,0.0,0,,Empty in this file
+3,loan_amnt,application,yes,number,no,100.0,100.0,1360,0.043,Amount the borrower applied for
+4,funded_amnt,lender_decision,no,number,no,100.0,100.0,1360,0.043,Amount LendingClub actually funded; used for profit in Stage 6
+5,funded_amnt_inv,lender_decision,no,number,no,100.0,100.0,1368,0.043,Portion funded by investors; a marketplace result
+6,term,application,no,category,no,100.0,100.0,1,,Constant: the scope is 36-month loans
+7,int_rate,lender_decision,no,number,no,100.0,100.0,198,0.303,Set from LendingClub's grade; drives profit in Stage 6
+8,installment,lender_decision,no,number,no,100.0,100.0,46745,0.016,Calculated from LendingClub's interest rate
+9,grade,lender_decision,no,category,no,100.0,100.0,7,,LendingClub's own risk grade; held out as the benchmark in Stage 5
+10,sub_grade,lender_decision,no,category,no,100.0,100.0,35,,LendingClub's own risk grade; held out as the benchmark in Stage 5
+11,emp_title,unusable,no,text,no,93.3,93.3,180437,,Free text typed by the borrower
+12,emp_length,application,yes,category,no,94.4,93.3,11,,Employment length stated by the borrower; missing where no job was given
+13,home_ownership,application,yes,category,no,100.0,100.0,4,,Stated by the borrower on the application
+14,annual_inc,application,yes,number,no,100.0,100.0,33520,0.171,Self-reported annual income at registration
+15,verification_status,lender_decision,no,category,no,100.0,100.0,3,,Reflects whom LendingClub chose to verify; verified borrowers default more because riskier applicants were checked
+16,issue_d,application,no,date,no,100.0,100.0,36,,"Issue month; used for the time split, not as a borrower fact"
+17,loan_status,outcome,no,category,no,100.0,100.0,2,,The outcome itself; source of the bad flag
+18,pymnt_plan,outcome,no,category,no,100.0,100.0,1,,Hardship or payment plan agreed after issue
+19,url,unusable,no,text,no,100.0,100.0,546018,,Identifier: link to the loan listing
+20,desc,unusable,no,text,no,18.3,0.0,47525,,Free text; filled for 15% of loans and for none in 2015
+21,purpose,application,yes,category,no,100.0,100.0,14,,Stated by the borrower on the application
+22,title,unusable,no,text,no,100.0,100.0,26685,,Free text typed by the borrower
+23,zip_code,application,no,category,no,100.0,100.0,913,,Excluded by policy: location can act as a proxy for protected characteristics. State is kept for dashboard charts
+24,addr_state,application,no,category,no,100.0,100.0,51,,Excluded by policy: location can act as a proxy for protected characteristics. State is kept for dashboard charts
+25,dti,application,yes,number,no,100.0,100.0,4034,0.131,"Debt-to-income ratio calculated at application, excluding the requested loan"
+26,delinq_2yrs,application,yes,number,no,100.0,100.0,26,0.012,Credit-bureau field from the report pulled at application; recorded in every year
+27,earliest_cr_line,application,yes,date,no,100.0,100.0,685,,Month of earliest credit line; converted to length of credit history in Stage 4
+28,fico_range_low,application,yes,number,no,100.0,100.0,38,0.191,Credit score band at loan origination (lower bound)
+29,fico_range_high,application,no,number,no,100.0,100.0,38,0.191,Duplicate: equals fico_range_low + 4 on all but 69 loans
+30,inq_last_6mths,application,yes,number,no,100.0,100.0,7,0.089,Credit-bureau field from the report pulled at application; recorded in every year
+31,mths_since_last_delinq,application,yes,number,yes,48.2,52.0,149,0.014,Credit-bureau field from the application report; missing means no such event on file
+32,mths_since_last_record,application,yes,number,yes,16.5,18.7,122,0.02,Credit-bureau field from the application report; missing means no such event on file
+33,open_acc,application,yes,number,no,100.0,100.0,71,0.008,Credit-bureau field from the report pulled at application; recorded in every year
+34,pub_rec,application,yes,number,no,100.0,100.0,29,0.018,Credit-bureau field from the report pulled at application; recorded in every year
+35,revol_bal,application,yes,number,no,100.0,100.0,61846,0.071,Credit-bureau field from the report pulled at application; recorded in every year
+36,revol_util,application,yes,number,no,99.9,100.0,1217,0.074,Credit-bureau field from the report pulled at application; recorded in every year
+37,total_acc,application,yes,number,no,100.0,100.0,124,0.055,Credit-bureau field from the report pulled at application; recorded in every year
+38,initial_list_status,lender_decision,no,category,no,100.0,100.0,2,,LendingClub's choice of whole or fractional listing on its marketplace
+39,out_prncp,outcome,no,number,no,100.0,100.0,1,,Principal still outstanding; updated over the life of the loan
+40,out_prncp_inv,outcome,no,number,no,100.0,100.0,1,,Principal still outstanding; updated over the life of the loan
+41,total_pymnt,outcome,no,number,no,100.0,100.0,507250,0.511,Payments received after issue; used for profit in Stage 6
+42,total_pymnt_inv,outcome,no,number,no,100.0,100.0,425189,0.511,Payments received after issue; used for profit in Stage 6
+43,total_rec_prncp,outcome,no,number,no,100.0,100.0,66673,0.657,Payments received after issue; used for profit in Stage 6
+44,total_rec_int,outcome,no,number,no,100.0,100.0,274025,0.096,Payments received after issue; used for profit in Stage 6
+45,total_rec_late_fee,outcome,no,number,no,100.0,100.0,6662,0.084,Payments received after issue; used for profit in Stage 6
+46,recoveries,outcome,no,number,no,100.0,100.0,48337,0.814,Recorded after charge-off; used for profit in Stage 6
+47,collection_recovery_fee,outcome,no,number,no,100.0,100.0,50924,0.736,Recorded after charge-off; used for profit in Stage 6
+48,last_pymnt_d,outcome,no,date,no,99.9,99.9,74,,Date recorded after issue
+49,last_pymnt_amnt,outcome,no,number,no,100.0,100.0,297155,0.544,Amount of the last payment received
+50,next_pymnt_d,outcome,no,date,no,0.0,0.0,0,,Date recorded after issue
+51,last_credit_pull_d,outcome,no,date,no,100.0,100.0,76,,Date recorded after issue
+52,last_fico_range_high,outcome,no,number,no,100.0,100.0,72,0.806,Credit score pulled after issue; reflects missed payments
+53,last_fico_range_low,outcome,no,number,no,100.0,100.0,71,0.806,Credit score pulled after issue; reflects missed payments
+54,collections_12_mths_ex_med,application,yes,number,no,100.0,100.0,11,0.003,Credit-bureau field from the report pulled at application; recorded in every year
+55,mths_since_last_major_derog,application,yes,number,yes,25.9,30.2,157,0.019,Credit-bureau field from the application report; missing means no such event on file
+56,policy_code,unusable,no,category,no,100.0,100.0,1,,Constant: one value for every loan in scope
+57,application_type,application,no,category,no,100.0,100.0,2,,"Near-constant: 239 joint applications, all issued in 2015"
+58,annual_inc_joint,unusable,no,number,no,0.0,0.1,183,,Joint-application field; empty for nearly every loan in scope
+59,dti_joint,unusable,no,number,no,0.0,0.1,225,,Joint-application field; empty for nearly every loan in scope
+60,verification_status_joint,unusable,no,number,no,0.0,0.1,1,,Joint-application field; empty for nearly every loan in scope
+61,acc_now_delinq,application,yes,number,no,100.0,100.0,8,0.001,"Credit-bureau field worded as current; alone it barely separates bad from good loans, consistent with a value frozen at application"
+62,tot_coll_amt,application,yes,number,no,100.0,100.0,8923,0.016,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+63,tot_cur_bal,application,yes,number,no,100.0,100.0,253840,0.132,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+64,open_acc_6m,application,no,number,no,0.0,5.3,13,,Not recorded in the training years: first appears in December 2015
+65,open_act_il,application,no,number,no,0.0,5.3,33,,Not recorded in the training years: first appears in December 2015
+66,open_il_12m,application,no,number,no,0.0,5.3,12,,Not recorded in the training years: first appears in December 2015
+67,open_il_24m,application,no,number,no,0.0,5.3,17,,Not recorded in the training years: first appears in December 2015
+68,mths_since_rcnt_il,application,no,number,no,0.0,5.1,193,,Not recorded in the training years: first appears in December 2015
+69,total_bal_il,application,no,number,no,0.0,5.3,12062,,Not recorded in the training years: first appears in December 2015
+70,il_util,application,no,number,no,0.0,4.5,155,,Not recorded in the training years: first appears in December 2015
+71,open_rv_12m,application,no,number,no,0.0,5.3,18,,Not recorded in the training years: first appears in December 2015
+72,open_rv_24m,application,no,number,no,0.0,5.3,28,,Not recorded in the training years: first appears in December 2015
+73,max_bal_bc,application,no,number,no,0.0,5.3,8530,,Not recorded in the training years: first appears in December 2015
+74,all_util,application,no,number,no,0.0,5.3,136,,Not recorded in the training years: first appears in December 2015
+75,total_rev_hi_lim,application,yes,number,no,100.0,100.0,15207,0.129,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+76,inq_fi,application,no,number,no,0.0,5.3,17,,Not recorded in the training years: first appears in December 2015
+77,total_cu_tl,application,no,number,no,0.0,5.3,30,,Not recorded in the training years: first appears in December 2015
+78,inq_last_12m,application,no,number,no,0.0,5.3,25,,Not recorded in the training years: first appears in December 2015
+79,acc_open_past_24mths,application,yes,number,no,100.0,100.0,48,0.135,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+80,avg_cur_bal,application,yes,number,no,100.0,100.0,59787,0.145,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+81,bc_open_to_buy,application,yes,number,no,99.0,99.0,54327,0.153,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+82,bc_util,application,yes,number,no,99.0,98.9,1342,0.097,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+83,chargeoff_within_12_mths,application,yes,number,no,100.0,100.0,10,0.0,Credit-bureau field from the report pulled at application; recorded in every year
+84,delinq_amnt,application,yes,number,no,100.0,100.0,1010,0.001,"Credit-bureau field worded as current; alone it barely separates bad from good loans, consistent with a value frozen at application"
+85,mo_sin_old_il_acct,application,yes,number,yes,96.1,96.5,480,0.067,Credit-bureau field from the application report (recorded from 2012); missing means no such account or event on file
+86,mo_sin_old_rev_tl_op,application,yes,number,no,100.0,100.0,721,0.103,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+87,mo_sin_rcnt_rev_tl_op,application,yes,number,no,100.0,100.0,241,0.1,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+88,mo_sin_rcnt_tl,application,yes,number,no,100.0,100.0,166,0.109,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+89,mort_acc,application,yes,number,no,100.0,100.0,35,0.119,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+90,mths_since_recent_bc,application,yes,number,no,99.1,99.0,436,0.095,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+91,mths_since_recent_bc_dlq,application,yes,number,yes,25.2,26.2,152,0.008,Credit-bureau field from the application report (recorded from 2012); missing means no such account or event on file
+92,mths_since_recent_inq,application,yes,number,yes,89.9,89.0,26,0.086,Credit-bureau field from the application report (recorded from 2012); missing means no such account or event on file
+93,mths_since_recent_revol_delinq,application,yes,number,yes,34.1,36.5,153,0.008,Credit-bureau field from the application report (recorded from 2012); missing means no such account or event on file
+94,num_accts_ever_120_pd,application,yes,number,no,100.0,100.0,35,0.022,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+95,num_actv_bc_tl,application,yes,number,no,100.0,100.0,29,0.031,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+96,num_actv_rev_tl,application,yes,number,no,100.0,100.0,45,0.081,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+97,num_bc_sats,application,yes,number,no,100.0,100.0,43,0.002,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+98,num_bc_tl,application,yes,number,no,100.0,100.0,61,0.036,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+99,num_il_tl,application,yes,number,no,100.0,100.0,101,0.041,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+100,num_op_rev_tl,application,yes,number,no,100.0,100.0,60,0.033,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+101,num_rev_accts,application,yes,number,no,100.0,100.0,89,0.022,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+102,num_rev_tl_bal_gt_0,application,yes,number,no,100.0,100.0,43,0.08,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+103,num_sats,application,yes,number,no,100.0,100.0,70,0.008,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+104,num_tl_120dpd_2m,application,yes,number,no,97.5,95.0,5,0.0,"Credit-bureau field worded as current; alone it barely separates bad from good loans, consistent with a value frozen at application"
+105,num_tl_30dpd,application,yes,number,no,100.0,100.0,5,0.001,"Credit-bureau field worded as current; alone it barely separates bad from good loans, consistent with a value frozen at application"
+106,num_tl_90g_dpd_24m,application,yes,number,no,100.0,100.0,23,0.006,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+107,num_tl_op_past_12m,application,yes,number,no,100.0,100.0,28,0.125,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+108,pct_tl_nvr_dlq,application,yes,number,no,100.0,100.0,547,0.01,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+109,percent_bc_gt_75,application,yes,number,no,99.0,98.9,206,0.104,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+110,pub_rec_bankruptcies,application,yes,number,no,100.0,100.0,11,0.014,Credit-bureau field from the report pulled at application; recorded in every year
+111,tax_liens,application,yes,number,no,100.0,100.0,30,0.001,Credit-bureau field from the report pulled at application; recorded in every year
+112,tot_hi_cred_lim,application,yes,number,no,100.0,100.0,265577,0.155,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+113,total_bal_ex_mort,application,yes,number,no,100.0,100.0,130422,0.052,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+114,total_bc_limit,application,yes,number,no,100.0,100.0,9432,0.146,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+115,total_il_high_credit_limit,application,yes,number,no,100.0,100.0,118853,0.042,"Credit-bureau field from the application report; recorded from 2012, complete for 2013 onward"
+116,revol_bal_joint,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+117,sec_app_fico_range_low,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+118,sec_app_fico_range_high,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+119,sec_app_earliest_cr_line,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+120,sec_app_inq_last_6mths,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+121,sec_app_mort_acc,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+122,sec_app_open_acc,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+123,sec_app_revol_util,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+124,sec_app_open_act_il,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+125,sec_app_num_rev_accts,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+126,sec_app_chargeoff_within_12_mths,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+127,sec_app_collections_12_mths_ex_med,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+128,sec_app_mths_since_last_major_derog,unusable,no,number,no,0.0,0.0,0,,Joint-application field; empty for nearly every loan in scope
+129,hardship_flag,outcome,no,category,no,100.0,100.0,1,,Hardship or payment plan agreed after issue
+130,hardship_type,outcome,no,category,no,0.0,0.4,1,,Hardship or payment plan agreed after issue
+131,hardship_reason,outcome,no,category,no,0.0,0.4,9,,Hardship or payment plan agreed after issue
+132,hardship_status,outcome,no,category,no,0.0,0.4,2,,Hardship or payment plan agreed after issue
+133,deferral_term,outcome,no,number,no,0.0,0.4,1,,Hardship plan detail recorded after issue
+134,hardship_amount,outcome,no,number,no,0.0,0.4,1228,,Hardship plan detail recorded after issue
+135,hardship_start_date,outcome,no,date,no,0.0,0.4,20,,Hardship plan date recorded after issue
+136,hardship_end_date,outcome,no,date,no,0.0,0.4,22,,Hardship plan date recorded after issue
+137,payment_plan_start_date,outcome,no,date,no,0.0,0.4,20,,Hardship plan date recorded after issue
+138,hardship_length,outcome,no,number,no,0.0,0.4,1,,Hardship plan detail recorded after issue
+139,hardship_dpd,outcome,no,number,no,0.0,0.4,30,,Hardship plan detail recorded after issue
+140,hardship_loan_status,outcome,no,category,no,0.0,0.4,4,,Hardship or payment plan agreed after issue
+141,orig_projected_additional_accrued_interest,outcome,no,number,no,0.0,0.4,1013,,Hardship plan detail recorded after issue
+142,hardship_payoff_balance_amount,outcome,no,number,no,0.0,0.4,1312,,Hardship plan detail recorded after issue
+143,hardship_last_payment_amount,outcome,no,number,no,0.0,0.4,1223,,Hardship plan detail recorded after issue
+144,disbursement_method,unusable,no,category,no,100.0,100.0,1,,Constant: one value for every loan in scope
+145,debt_settlement_flag,outcome,no,category,no,100.0,100.0,2,,Debt settlement arranged after charge-off
+146,debt_settlement_flag_date,outcome,no,date,no,1.1,2.2,62,,Debt settlement date recorded after charge-off
+147,settlement_status,outcome,no,category,no,1.1,2.2,3,,Debt settlement arranged after charge-off
+148,settlement_date,outcome,no,date,no,1.1,2.2,68,,Debt settlement date recorded after charge-off
+149,settlement_amount,outcome,no,number,no,1.1,2.2,7355,,Debt settlement detail recorded after charge-off
+150,settlement_percentage,outcome,no,number,no,1.1,2.2,1056,,Debt settlement detail recorded after charge-off
+151,settlement_term,outcome,no,number,no,1.1,2.2,29,,Debt settlement detail recorded after charge-off

@@ -14,3 +14,4 @@ venv/
 # Notebooks and editors
 .ipynb_checkpoints/
 .vscode/
+.vs/

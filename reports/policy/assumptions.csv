@@ -1,0 +1,4 @@
+name,value,note
+cost_of_funds_pct,4.0,"Assumed, second analysis only. What the lender pays for money, % a year"
+cutoff_profit_only,519.0,Profit only. Chosen on 2013-2014 loans. Approve at this champion score or higher
+cutoff_with_funding,537.0,With cost of funds. Chosen on 2013-2014 loans. Approve at this champion score or higher

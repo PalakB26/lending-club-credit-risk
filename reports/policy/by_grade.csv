@@ -1,0 +1,29 @@
+analysis,sample,grade,loans,loans_declined,declined_pct,share_of_declined_pct,bad_rate_declined_pct,bad_rate_approved_pct
+Profit only,train,A,52390,0,0.0,0.0,,5.12
+Profit only,train,B,93773,6,0.01,2.03,33.33,10.32
+Profit only,train,C,68735,37,0.05,12.5,32.43,16.5
+Profit only,train,D,35015,98,0.28,33.11,42.86,21.38
+Profit only,train,E,10297,86,0.84,29.05,51.16,25.65
+Profit only,train,F,2588,59,2.28,19.93,50.85,28.35
+Profit only,train,G,194,10,5.15,3.38,70.0,33.7
+Profit only,test,A,70118,0,0.0,0.0,,5.42
+Profit only,test,B,91725,6,0.01,1.04,16.67,11.9
+Profit only,test,C,77423,82,0.11,14.26,39.02,19.42
+Profit only,test,D,32711,180,0.55,31.3,40.0,26.14
+Profit only,test,E,9443,190,2.01,33.04,47.37,32.54
+Profit only,test,F,1361,79,5.8,13.74,48.1,42.04
+Profit only,test,G,245,38,15.51,6.61,65.79,42.51
+With cost of funds,train,A,52390,10,0.02,0.14,20.0,5.11
+With cost of funds,train,B,93773,345,0.37,4.71,29.28,10.25
+With cost of funds,train,C,68735,1919,2.79,26.21,30.17,16.12
+With cost of funds,train,D,35015,2807,8.02,38.33,34.81,20.27
+With cost of funds,train,E,10297,1520,14.76,20.76,36.18,24.07
+With cost of funds,train,F,2588,656,25.35,8.96,38.41,25.62
+With cost of funds,train,G,194,66,34.02,0.9,40.91,32.81
+With cost of funds,test,A,70118,16,0.02,0.15,18.75,5.42
+With cost of funds,test,B,91725,480,0.52,4.56,28.96,11.81
+With cost of funds,test,C,77423,3305,4.27,31.42,31.23,18.91
+With cost of funds,test,D,32711,3896,11.91,37.03,35.24,25.0
+With cost of funds,test,E,9443,2155,22.82,20.48,41.44,30.3
+With cost of funds,test,F,1361,528,38.8,5.02,48.48,38.54
+With cost of funds,test,G,245,140,57.14,1.33,52.14,38.1

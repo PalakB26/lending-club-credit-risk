@@ -1,0 +1,9 @@
+analysis,sample,decision,loans,share_pct,bad_rate_pct,avg_int_rate_pct,funded_musd,profit_musd,funding_cost_musd,net_profit_musd,net_profit_per_100
+Profit only,train,Approved,262696,99.89,13.15,12.45,3315.28,319.92,0.0,319.92,9.65
+Profit only,train,Declined,296,0.11,46.28,19.57,2.85,-0.12,0.0,-0.12,-4.2
+Profit only,test,Approved,282451,99.8,14.83,11.05,3618.72,230.63,0.0,230.63,6.37
+Profit only,test,Declined,575,0.2,44.87,18.78,5.58,-0.36,0.0,-0.36,-6.41
+With cost of funds,train,Approved,255669,97.22,12.6,12.32,3242.59,317.63,168.52,149.11,4.6
+With cost of funds,train,Declined,7323,2.78,33.98,17.92,75.54,2.17,3.79,-1.62,-2.14
+With cost of funds,test,Approved,272506,96.28,14.08,10.89,3512.07,231.6,179.43,52.16,1.49
+With cost of funds,test,Declined,10520,3.72,35.83,16.49,112.23,-1.33,5.43,-6.76,-6.03

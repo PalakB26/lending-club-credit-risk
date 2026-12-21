@@ -1,0 +1,7 @@
+analysis,scenario,bad_rate_multiplier,bad_rate_pct,cutoff,net_profit_approve_all_musd,net_profit_policy_musd,gain_musd,best_cutoff,best_approval_rate_pct,best_gain_musd
+Profit only,As it happened,1.0,14.89,519,230.27,230.63,0.36,535,97.11,1.62
+Profit only,25% more loans go bad,1.25,18.61,519,158.95,159.73,0.77,549,86.78,12.31
+Profit only,50% more loans go bad,1.5,22.33,519,87.64,88.83,1.19,558,74.02,39.03
+With cost of funds,As it happened,1.0,14.89,537,45.4,52.16,6.76,555,78.8,15.84
+With cost of funds,25% more loans go bad,1.25,18.61,537,-24.66,-11.67,12.98,569,53.63,54.26
+With cost of funds,50% more loans go bad,1.5,22.33,537,-94.71,-75.51,19.2,581,31.79,109.32

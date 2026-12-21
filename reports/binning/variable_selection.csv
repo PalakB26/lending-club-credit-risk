@@ -1,0 +1,63 @@
+rank_by_iv,variable,source,kind,bands,direction,missing_values,information_value,stability_index,same_order_on_test,closest_selected,correlation,decision,reason
+1,credit_score,"raw (fico_range_low, renamed)",number,6,Higher is safer,Treated as the riskiest band: Up to 670,0.1281,0.0022,yes,,,selected,Meets all three rules
+2,annual_inc,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 26,000",0.0875,0.0015,yes,credit_score,0.151,selected,Meets all three rules
+3,tot_hi_cred_lim,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 35,269",0.0775,0.0062,yes,annual_inc,0.532,selected,Meets all three rules
+4,bc_open_to_buy,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 774,0.0768,0.0112,yes,credit_score,0.506,selected,Meets all three rules
+5,avg_cur_bal,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 2,728",0.0728,0.004,yes,tot_hi_cred_lim,0.856,dropped,"Correlation 0.86 with tot_hi_cred_lim, which has a higher information value"
+6,total_bc_limit,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 3,450",0.0706,0.0053,yes,bc_open_to_buy,0.781,dropped,"Correlation 0.78 with bc_open_to_buy, which has a higher information value"
+7,tot_cur_bal,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 51,381",0.0635,0.0033,yes,tot_hi_cred_lim,0.938,dropped,"Correlation 0.94 with tot_hi_cred_lim, which has a higher information value"
+8,total_rev_hi_lim,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 7,600",0.0569,0.0091,yes,bc_open_to_buy,0.701,dropped,"Correlation 0.70 with bc_open_to_buy, which has a higher information value"
+9,acc_open_past_24mths,raw,number,6,Higher is riskier,Treated as the riskiest band: 8 and above,0.0561,0.0178,yes,tot_hi_cred_lim,0.118,selected,Meets all three rules
+10,dti,raw,number,6,Higher is riskier,Treated as the riskiest band: Above 26.19,0.0512,0.0199,yes,annual_inc,0.215,selected,Meets all three rules
+11,num_tl_op_past_12m,raw,number,6,Higher is riskier,Treated as the riskiest band: 5 and above,0.0492,0.0254,yes,acc_open_past_24mths,0.698,dropped,"Correlation 0.70 with acc_open_past_24mths, which has a higher information value"
+12,mort_acc,raw,number,6,Higher is safer,Treated as the riskiest band: 0,0.0475,0.0067,yes,tot_hi_cred_lim,0.634,dropped,"Correlation 0.63 with tot_hi_cred_lim, which has a higher information value"
+13,home_ownership,raw,category,3,Category,Unseen categories go to: RENT,0.0424,0.0038,yes,tot_hi_cred_lim,0.607,dropped,"Correlation 0.61 with tot_hi_cred_lim, which has a higher information value"
+14,loan_to_income_pct,derived from loan_amnt and annual_inc,number,6,Higher is riskier,Treated as the riskiest band: Above 31.76,0.0424,0.0019,yes,annual_inc,0.334,selected,Meets all three rules
+15,mo_sin_rcnt_tl,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 1,0.0372,0.0037,yes,acc_open_past_24mths,0.505,selected,Meets all three rules
+16,mo_sin_old_rev_tl_op,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 63,0.0357,0.027,yes,annual_inc,0.251,selected,Meets all three rules
+17,percent_bc_gt_75,raw,number,7,Higher is riskier,Own band,0.0356,0.0253,yes,bc_open_to_buy,0.564,selected,Meets all three rules
+18,mo_sin_rcnt_rev_tl_op,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 1,0.0329,0.0009,yes,mo_sin_rcnt_tl,0.726,dropped,"Correlation 0.73 with mo_sin_rcnt_tl, which has a higher information value"
+19,mths_since_recent_inq,raw,number,7,Higher is safer,Own band,0.0323,0.0034,yes,mo_sin_rcnt_tl,0.348,selected,Meets all three rules
+20,mths_since_recent_bc,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 2,0.0291,0.0032,yes,mo_sin_rcnt_tl,0.452,selected,Meets all three rules
+21,bc_util,raw,number,7,Higher is riskier,Own band,0.0289,0.0183,yes,percent_bc_gt_75,0.75,dropped,"Correlation 0.75 with percent_bc_gt_75, which has a higher information value"
+22,inq_last_6mths,raw,number,4,Higher is riskier,Treated as the riskiest band: 3 and above,0.0282,0.0372,yes,mths_since_recent_inq,0.762,dropped,"Correlation 0.76 with mths_since_recent_inq, which has a higher information value"
+23,credit_history_months,derived from earliest_cr_line,number,6,Higher is safer,Treated as the riskiest band: Up to 76,0.022,0.0073,yes,mo_sin_old_rev_tl_op,0.845,dropped,"Correlation 0.84 with mo_sin_old_rev_tl_op, which has a higher information value"
+24,mo_sin_old_il_acct,raw,number,7,Higher is safer,Own band,0.0215,0.0049,yes,mo_sin_old_rev_tl_op,0.382,selected,Meets all three rules
+25,num_actv_rev_tl,raw,number,6,Higher is riskier,Treated as the riskiest band: 11 and above,0.0209,0.0095,yes,acc_open_past_24mths,0.276,selected,Meets all three rules
+26,num_rev_tl_bal_gt_0,raw,number,6,Higher is riskier,Treated as the riskiest band: 10 and above,0.02,0.0069,yes,num_actv_rev_tl,0.974,dropped,"Correlation 0.97 with num_actv_rev_tl, which has a higher information value"
+27,emp_length_years,derived from emp_length,number,7,Higher is safer,Own band,0.0196,0.006,no,,,dropped,Information value 0.0196 is below 0.02
+28,purpose,raw,category,7,Category,Unseen categories go to: Other and rare,0.0196,0.0018,yes,,,dropped,Information value 0.0196 is below 0.02
+29,revol_bal,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 7,779",0.0193,0.0042,yes,,,dropped,Information value 0.0193 is below 0.02
+30,revol_util,raw,number,6,Higher is riskier,Treated as the riskiest band: Above 86.1,0.0185,0.0203,yes,,,dropped,Information value 0.0185 is below 0.02
+31,total_acc,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 9,0.0101,0.0029,yes,,,dropped,Information value 0.0101 is below 0.02
+32,total_bal_ex_mort,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 26,422",0.0092,0.0122,no,,,dropped,Information value 0.0092 is below 0.02
+33,loan_amnt,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 9,600",0.0082,0.0052,no,,,dropped,Information value 0.0082 is below 0.02
+34,total_il_high_credit_limit,raw,number,6,Higher is safer,"Treated as the riskiest band: Up to 17,391",0.0071,0.0144,no,,,dropped,Information value 0.0071 is below 0.02
+35,num_il_tl,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 1,0.0064,0.001,no,,,dropped,Information value 0.0064 is below 0.02
+36,revol_bal_to_income_pct,derived from revol_bal and annual_inc,number,5,Higher is riskier,Treated as the riskiest band: Above 33.1,0.006,0.0025,no,,,dropped,Information value 0.0060 is below 0.02
+37,num_bc_tl,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 3,0.0055,0.0253,no,,,dropped,Information value 0.0055 is below 0.02
+38,num_actv_bc_tl,raw,number,5,Higher is riskier,Treated as the riskiest band: 7 and above,0.0041,0.0052,yes,,,dropped,Information value 0.0041 is below 0.02
+39,mths_since_last_major_derog,raw,number,3,Higher is riskier,Own band,0.004,0.0114,yes,,,dropped,Information value 0.0040 is below 0.02
+40,num_op_rev_tl,raw,number,6,Higher is riskier,Treated as the riskiest band: 13 and above,0.0036,0.0083,yes,,,dropped,Information value 0.0036 is below 0.02
+41,mths_since_last_record,raw,number,3,Higher is riskier,Own band,0.003,0.006,yes,,,dropped,Information value 0.0030 is below 0.02
+42,num_accts_ever_120_pd,raw,number,2,Higher is riskier,Treated as the riskiest band: 1 and above,0.0028,0.0052,yes,,,dropped,Information value 0.0028 is below 0.02
+43,pub_rec,raw,number,2,Higher is riskier,Treated as the riskiest band: 1 and above,0.0023,0.0032,yes,,,dropped,Information value 0.0023 is below 0.02
+44,tot_coll_amt,raw,number,2,Higher is riskier,Treated as the riskiest band: 1 and above,0.0021,0.0078,yes,,,dropped,Information value 0.0021 is below 0.02
+45,num_rev_accts,raw,number,6,Higher is safer,Treated as the riskiest band: Up to 5,0.002,0.0131,no,,,dropped,Information value 0.0020 is below 0.02
+46,pub_rec_bankruptcies,raw,number,2,Higher is riskier,Treated as the riskiest band: 1 and above,0.0016,0.0,yes,,,dropped,Information value 0.0016 is below 0.02
+47,delinq_2yrs,raw,number,3,Higher is riskier,Treated as the riskiest band: 2 and above,0.0015,0.0019,yes,,,dropped,Information value 0.0015 is below 0.02
+48,mths_since_last_delinq,raw,number,5,Higher is safer,Own band,0.0014,0.0063,no,,,dropped,Information value 0.0014 is below 0.02
+49,pct_tl_nvr_dlq,raw,number,2,Higher is safer,Treated as the riskiest band: Up to 94.7,0.001,0.0079,yes,,,dropped,Information value 0.0010 is below 0.02
+50,mths_since_recent_bc_dlq,raw,number,3,Higher is riskier,Own band,0.0009,0.0005,yes,,,dropped,Information value 0.0009 is below 0.02
+51,num_bc_sats,raw,number,2,Higher is safer,Treated as the riskiest band: Up to 1,0.0007,0.0022,yes,,,dropped,Information value 0.0007 is below 0.02
+52,mths_since_recent_revol_delinq,raw,number,3,Higher is safer,Own band,0.0006,0.0027,yes,,,dropped,Information value 0.0006 is below 0.02
+53,num_tl_120dpd_2m,raw,number,2,No pattern,Own band,0.0006,0.0176,yes,,,dropped,Information value 0.0006 is below 0.02
+54,num_tl_90g_dpd_24m,raw,number,2,Higher is riskier,Treated as the riskiest band: 1 and above,0.0006,0.0005,yes,,,dropped,Information value 0.0006 is below 0.02
+55,num_sats,raw,number,4,Higher is riskier,Treated as the riskiest band: 11 and above,0.0002,0.0027,yes,,,dropped,Information value 0.0002 is below 0.02
+56,open_acc,raw,number,6,Higher is riskier,Treated as the riskiest band: 14 and above,0.0002,0.0062,yes,,,dropped,Information value 0.0002 is below 0.02
+57,collections_12_mths_ex_med,raw,number,1,No pattern,Treated as the riskiest band: All values,0.0,0.0,yes,,,dropped,No pattern: every value fell into one band
+58,acc_now_delinq,raw,number,1,No pattern,Treated as the riskiest band: All values,0.0,0.0,yes,,,dropped,No pattern: every value fell into one band
+59,chargeoff_within_12_mths,raw,number,1,No pattern,Treated as the riskiest band: All values,0.0,0.0,yes,,,dropped,No pattern: every value fell into one band
+60,delinq_amnt,raw,number,1,No pattern,Treated as the riskiest band: All values,0.0,0.0,yes,,,dropped,No pattern: every value fell into one band
+61,num_tl_30dpd,raw,number,1,No pattern,Treated as the riskiest band: All values,0.0,0.0,yes,,,dropped,No pattern: every value fell into one band
+62,tax_liens,raw,number,1,No pattern,Treated as the riskiest band: All values,0.0,0.0,yes,,,dropped,No pattern: every value fell into one band

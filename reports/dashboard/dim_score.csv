@@ -1,0 +1,160 @@
+score,score_band,score_band_order,decision_profit_only,decision_with_funding
+492,Below 527,1,Declined,Declined
+493,Below 527,1,Declined,Declined
+494,Below 527,1,Declined,Declined
+495,Below 527,1,Declined,Declined
+496,Below 527,1,Declined,Declined
+497,Below 527,1,Declined,Declined
+498,Below 527,1,Declined,Declined
+499,Below 527,1,Declined,Declined
+500,Below 527,1,Declined,Declined
+501,Below 527,1,Declined,Declined
+502,Below 527,1,Declined,Declined
+503,Below 527,1,Declined,Declined
+504,Below 527,1,Declined,Declined
+505,Below 527,1,Declined,Declined
+506,Below 527,1,Declined,Declined
+507,Below 527,1,Declined,Declined
+508,Below 527,1,Declined,Declined
+509,Below 527,1,Declined,Declined
+510,Below 527,1,Declined,Declined
+511,Below 527,1,Declined,Declined
+512,Below 527,1,Declined,Declined
+513,Below 527,1,Declined,Declined
+514,Below 527,1,Declined,Declined
+515,Below 527,1,Declined,Declined
+516,Below 527,1,Declined,Declined
+517,Below 527,1,Declined,Declined
+518,Below 527,1,Declined,Declined
+519,Below 527,1,Approved,Declined
+520,Below 527,1,Approved,Declined
+521,Below 527,1,Approved,Declined
+522,Below 527,1,Approved,Declined
+523,Below 527,1,Approved,Declined
+524,Below 527,1,Approved,Declined
+525,Below 527,1,Approved,Declined
+526,Below 527,1,Approved,Declined
+527,527 to 531,2,Approved,Declined
+528,527 to 531,2,Approved,Declined
+529,527 to 531,2,Approved,Declined
+530,527 to 531,2,Approved,Declined
+531,527 to 531,2,Approved,Declined
+532,532 to 536,3,Approved,Declined
+533,532 to 536,3,Approved,Declined
+534,532 to 536,3,Approved,Declined
+535,532 to 536,3,Approved,Declined
+536,532 to 536,3,Approved,Declined
+537,537 to 541,4,Approved,Approved
+538,537 to 541,4,Approved,Approved
+539,537 to 541,4,Approved,Approved
+540,537 to 541,4,Approved,Approved
+541,537 to 541,4,Approved,Approved
+542,542 to 546,5,Approved,Approved
+543,542 to 546,5,Approved,Approved
+544,542 to 546,5,Approved,Approved
+545,542 to 546,5,Approved,Approved
+546,542 to 546,5,Approved,Approved
+547,547 to 551,6,Approved,Approved
+548,547 to 551,6,Approved,Approved
+549,547 to 551,6,Approved,Approved
+550,547 to 551,6,Approved,Approved
+551,547 to 551,6,Approved,Approved
+552,552 to 556,7,Approved,Approved
+553,552 to 556,7,Approved,Approved
+554,552 to 556,7,Approved,Approved
+555,552 to 556,7,Approved,Approved
+556,552 to 556,7,Approved,Approved
+557,557 to 561,8,Approved,Approved
+558,557 to 561,8,Approved,Approved
+559,557 to 561,8,Approved,Approved
+560,557 to 561,8,Approved,Approved
+561,557 to 561,8,Approved,Approved
+562,562 to 566,9,Approved,Approved
+563,562 to 566,9,Approved,Approved
+564,562 to 566,9,Approved,Approved
+565,562 to 566,9,Approved,Approved
+566,562 to 566,9,Approved,Approved
+567,567 to 571,10,Approved,Approved
+568,567 to 571,10,Approved,Approved
+569,567 to 571,10,Approved,Approved
+570,567 to 571,10,Approved,Approved
+571,567 to 571,10,Approved,Approved
+572,572 to 576,11,Approved,Approved
+573,572 to 576,11,Approved,Approved
+574,572 to 576,11,Approved,Approved
+575,572 to 576,11,Approved,Approved
+576,572 to 576,11,Approved,Approved
+577,577 to 581,12,Approved,Approved
+578,577 to 581,12,Approved,Approved
+579,577 to 581,12,Approved,Approved
+580,577 to 581,12,Approved,Approved
+581,577 to 581,12,Approved,Approved
+582,582 to 586,13,Approved,Approved
+583,582 to 586,13,Approved,Approved
+584,582 to 586,13,Approved,Approved
+585,582 to 586,13,Approved,Approved
+586,582 to 586,13,Approved,Approved
+587,587 to 591,14,Approved,Approved
+588,587 to 591,14,Approved,Approved
+589,587 to 591,14,Approved,Approved
+590,587 to 591,14,Approved,Approved
+591,587 to 591,14,Approved,Approved
+592,592 to 596,15,Approved,Approved
+593,592 to 596,15,Approved,Approved
+594,592 to 596,15,Approved,Approved
+595,592 to 596,15,Approved,Approved
+596,592 to 596,15,Approved,Approved
+597,597 to 601,16,Approved,Approved
+598,597 to 601,16,Approved,Approved
+599,597 to 601,16,Approved,Approved
+600,597 to 601,16,Approved,Approved
+601,597 to 601,16,Approved,Approved
+602,602 to 606,17,Approved,Approved
+603,602 to 606,17,Approved,Approved
+604,602 to 606,17,Approved,Approved
+605,602 to 606,17,Approved,Approved
+606,602 to 606,17,Approved,Approved
+607,607 or higher,18,Approved,Approved
+608,607 or higher,18,Approved,Approved
+609,607 or higher,18,Approved,Approved
+610,607 or higher,18,Approved,Approved
+611,607 or higher,18,Approved,Approved
+612,607 or higher,18,Approved,Approved
+613,607 or higher,18,Approved,Approved
+614,607 or higher,18,Approved,Approved
+615,607 or higher,18,Approved,Approved
+616,607 or higher,18,Approved,Approved
+617,607 or higher,18,Approved,Approved
+618,607 or higher,18,Approved,Approved
+619,607 or higher,18,Approved,Approved
+620,607 or higher,18,Approved,Approved
+621,607 or higher,18,Approved,Approved
+622,607 or higher,18,Approved,Approved
+623,607 or higher,18,Approved,Approved
+624,607 or higher,18,Approved,Approved
+625,607 or higher,18,Approved,Approved
+626,607 or higher,18,Approved,Approved
+627,607 or higher,18,Approved,Approved
+628,607 or higher,18,Approved,Approved
+629,607 or higher,18,Approved,Approved
+630,607 or higher,18,Approved,Approved
+631,607 or higher,18,Approved,Approved
+632,607 or higher,18,Approved,Approved
+633,607 or higher,18,Approved,Approved
+634,607 or higher,18,Approved,Approved
+635,607 or higher,18,Approved,Approved
+636,607 or higher,18,Approved,Approved
+637,607 or higher,18,Approved,Approved
+638,607 or higher,18,Approved,Approved
+639,607 or higher,18,Approved,Approved
+640,607 or higher,18,Approved,Approved
+641,607 or higher,18,Approved,Approved
+642,607 or higher,18,Approved,Approved
+643,607 or higher,18,Approved,Approved
+644,607 or higher,18,Approved,Approved
+645,607 or higher,18,Approved,Approved
+646,607 or higher,18,Approved,Approved
+647,607 or higher,18,Approved,Approved
+648,607 or higher,18,Approved,Approved
+649,607 or higher,18,Approved,Approved
+650,607 or higher,18,Approved,Approved

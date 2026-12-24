@@ -1,6 +1,6 @@
 # Stage 6: the cut-off and what it is worth
 
-[Back to the README](../README.md) | [Previous: Stage 5: choose the model](05_choose_the_model.md)
+[Back to the README](../README.md) | [Previous: Stage 5: choose the model](05_choose_the_model.md) | [Next: Stage 7: dashboard and policy memo](07_dashboard_and_memo.md)
 
 Stage 6 answers the project's second and third questions: where should the approve or decline line go, what is it worth, and does it hold on 2015? It does so twice, as two separate analyses.
 

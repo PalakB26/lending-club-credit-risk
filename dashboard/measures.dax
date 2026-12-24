@@ -1,0 +1,117 @@
+// Measures for the Lending Club policy dashboard (dashboard/lending_club_policy.pbix).
+//
+// PART A records the two slider parameters and the two helper tables in the report.
+// PART B defines every measure. It is also a complete DAX query: run in DAX query
+// view, it returns one row per period that must equal the two "537, 4.0" rows of
+// reports/dashboard/expected_values.csv.
+//
+// The defaults 537 and 4 in PART A are the Stage 6 cut-off and cost of funds.
+// They are only the starting positions of the two sliders.
+
+
+// ---------------------------------------------------------------- PART A
+// The two sliders are numeric range parameters. A parameter is the only kind of
+// table whose slicer has the "Single value" style, which gives a slider with one
+// handle.
+//
+//   Parameter: Cutoff    Data type: Whole number     Minimum 490   Maximum 650   Increment 1     Default 537
+//   Parameter: Funding   Data type: Decimal number   Minimum 0     Maximum 8     Increment 0.5   Default 4
+//
+// Each parameter is a table with one column of the same name (Cutoff[Cutoff],
+// Funding[Funding]) and a measure holding the slider's value ([Cutoff Value],
+// [Funding Value]). Neither table has a relationship to any other, so moving a
+// slider changes the measures and nothing else.
+//
+// Two calculated tables:
+//
+//   Cutoff axis = GENERATESERIES ( 490, 650, 1 )
+//   Metrics = { BLANK () }
+//
+// Cutoff axis is the x-axis of the "net profit at every cut-off" chart.
+// Metrics is an empty table that only holds the measures.
+
+
+// ---------------------------------------------------------------- PART B
+DEFINE
+
+    // ---- the two sliders. [Cutoff Value] and [Funding Value] belong to the
+    //      parameters in PART A.
+    MEASURE Metrics[Cost of funds %] = [Funding Value]
+
+    // ---- the loans
+    MEASURE Metrics[Loans] = SUM ( fact_loans[loans] )
+    MEASURE Metrics[Bad loans] = CALCULATE ( [Loans], fact_loans[outcome] = "Bad" )
+    MEASURE Metrics[Bad rate] = DIVIDE ( [Bad loans], [Loans] )
+    MEASURE Metrics[Predicted bad rate] = DIVIDE ( SUM ( fact_loans[predicted_bad] ), [Loans] )
+    MEASURE Metrics[Amount lent] = SUM ( fact_loans[amount_lent] )
+    MEASURE Metrics[Average interest rate] =
+        DIVIDE ( SUM ( fact_loans[interest_weight] ), [Amount lent] ) / 100
+
+    // ---- the money
+    // Profit is payments received, minus the amount lent and collection fees.
+    // Funding cost is the cost of funds charged on the money each loan tied up.
+    MEASURE Metrics[Profit] = SUM ( fact_loans[profit] )
+    MEASURE Metrics[Funding cost] = [Cost of funds %] / 100 * SUM ( fact_loans[money_years] )
+    MEASURE Metrics[Net profit] = [Profit] - [Funding cost]
+    MEASURE Metrics[Net profit per $100 lent] = DIVIDE ( [Net profit], [Amount lent] ) * 100
+
+    // ---- the policy: approve a loan when its score is at or above the cut-off
+    MEASURE Metrics[Approved loans] =
+        VAR c = [Cutoff Value]
+        RETURN CALCULATE ( [Loans], KEEPFILTERS ( dim_score[score] >= c ) )
+    MEASURE Metrics[Declined loans] = [Loans] - [Approved loans]
+    MEASURE Metrics[Approval rate] = DIVIDE ( [Approved loans], [Loans] )
+    MEASURE Metrics[Share declined] = DIVIDE ( [Declined loans], [Loans] )
+    MEASURE Metrics[Bad rate of approved loans] =
+        VAR c = [Cutoff Value]
+        RETURN CALCULATE ( [Bad rate], KEEPFILTERS ( dim_score[score] >= c ) )
+    MEASURE Metrics[Bad rate of declined loans] =
+        VAR c = [Cutoff Value]
+        RETURN CALCULATE ( [Bad rate], KEEPFILTERS ( dim_score[score] < c ) )
+    MEASURE Metrics[Amount lent on declined loans] =
+        VAR c = [Cutoff Value]
+        RETURN CALCULATE ( [Amount lent], KEEPFILTERS ( dim_score[score] < c ) )
+    MEASURE Metrics[Net profit with cut-off] =
+        VAR c = [Cutoff Value]
+        RETURN CALCULATE ( [Net profit], KEEPFILTERS ( dim_score[score] >= c ) )
+    // Declining a loan gains whatever that loan lost.
+    MEASURE Metrics[Gain from cut-off] = [Net profit with cut-off] - [Net profit]
+    MEASURE Metrics[Gain per declined loan] = DIVIDE ( [Gain from cut-off], [Declined loans] )
+
+    // ---- net profit at every possible cut-off, for the curve on the simulator page
+    MEASURE Metrics[Net profit at each cut-off] =
+        VAR c = SELECTEDVALUE ( 'Cutoff axis'[Value] )
+        RETURN
+            IF ( NOT ISBLANK ( c ), CALCULATE ( [Net profit], KEEPFILTERS ( dim_score[score] >= c ) ) )
+    // One point on that curve: where the cut-off slider currently sits.
+    MEASURE Metrics[Chosen cut-off point] =
+        VAR c = SELECTEDVALUE ( 'Cutoff axis'[Value] )
+        RETURN IF ( c = [Cutoff Value], [Net profit at each cut-off] )
+
+    // ---- words and colours that follow the sliders
+    MEASURE Metrics[Policy sentence] =
+        "Approve at a score of " & [Cutoff Value] & " or higher. With money costing "
+            & FORMAT ( [Cost of funds %], "0.0" ) & "% a year, that declines "
+            & FORMAT ( [Declined loans], "#,0" ) & " loans ("
+            & FORMAT ( [Share declined], "0.0%" ) & ") and changes net profit by "
+            & FORMAT ( [Gain from cut-off] / 1000000, "$#,0.0" ) & "M."
+    // Grey when any score in the band is declined, blue otherwise.
+    MEASURE Metrics[Band colour] =
+        IF ( MIN ( dim_score[score] ) >= [Cutoff Value], "#257DE0", "#B8B8B8" )
+
+// ---- the check. With no slicers, the sliders sit at 537 and 4%, so these two
+//      rows must equal the two "537, 4.0" rows of expected_values.csv.
+EVALUATE
+SUMMARIZECOLUMNS (
+    dim_quarter[period],
+    "Loans", [Loans],
+    "Declined loans", [Declined loans],
+    "Bad rate of declined loans", [Bad rate of declined loans],
+    "Bad rate of approved loans", [Bad rate of approved loans],
+    "Profit", [Profit],
+    "Funding cost", [Funding cost],
+    "Net profit", [Net profit],
+    "Net profit with cut-off", [Net profit with cut-off],
+    "Gain from cut-off", [Gain from cut-off]
+)
+ORDER BY dim_quarter[period]

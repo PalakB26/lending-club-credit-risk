@@ -1,0 +1,64 @@
+{
+  "name": "Lending Club policy",
+  "dataColors": [
+    "#257DE0",
+    "#F47230",
+    "#B8B8B8",
+    "#191919",
+    "#7FB3EC",
+    "#F9AB83",
+    "#666666",
+    "#D9D9D9"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#191919",
+  "tableAccent": "#257DE0",
+  "good": "#257DE0",
+  "neutral": "#B8B8B8",
+  "bad": "#F47230",
+  "maximum": "#257DE0",
+  "center": "#E6E6E6",
+  "minimum": "#F47230",
+  "textClasses": {
+    "label": {
+      "fontSize": 15
+    },
+    "header": {
+      "fontSize": 16
+    },
+    "title": {
+      "fontSize": 18
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "*": [
+          {
+            "fontSize": 15,
+            "textSize": 15
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 18
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "*": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 16
+          }
+        ]
+      }
+    }
+  }
+}

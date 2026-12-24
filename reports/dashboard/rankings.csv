@@ -1,0 +1,9 @@
+period,ranker,ranker_order,gini,ks
+Test: 2015,Champion,1,0.3664,0.2657
+Test: 2015,LendingClub sub-grade,2,0.3573,0.2619
+Test: 2015,Simple scorecard,3,0.338,0.2441
+Test: 2015,LendingClub grade,4,0.3351,0.2616
+Training: 2013-2014,Champion,1,0.3617,0.2629
+Training: 2013-2014,LendingClub sub-grade,2,0.3119,0.2299
+Training: 2013-2014,Simple scorecard,3,0.3264,0.2337
+Training: 2013-2014,LendingClub grade,4,0.2917,0.2299

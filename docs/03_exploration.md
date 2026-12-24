@@ -2,7 +2,7 @@
 
 [Back to the README](../README.md) | [Previous: Stage 2: leakage audit](02_leakage_audit.md) | [Next: Stage 4: binning and input selection](04_binning_and_selection.md)
 
-Stage 3 describes the portfolio before any model is built. `sql/05_explore.sql` builds one summary table per question, exported to `reports/explore/` for the dashboard. Grade, interest rate and the payment columns are used freely here: they are barred from the model's inputs, not from describing the portfolio.
+Stage 3 describes the portfolio before any model is built. `sql/05_explore.sql` builds one summary table per question, exported to `reports/explore/`. Grade, interest rate and the payment columns are used freely here: they are barred from the model's inputs, not from describing the portfolio.
 
 Profit is payments received minus amount funded minus collection fees, over the whole life of the loan. It ignores the time value of money.
 

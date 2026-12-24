@@ -5,7 +5,7 @@ Run from the project root, after Stages 1 and 2:
     python src/run_stage3.py
 
 Outputs
-    reports/explore/*.csv      one summary table per question (read by Power BI)
+    reports/explore/*.csv      one summary table per question
     reports/figures/*.png      charts for the README
 """
 

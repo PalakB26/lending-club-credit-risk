@@ -24,6 +24,7 @@ The data is LendingClub's public file of 2.26 million accepted loans. The projec
 | 4. Binning and selection | Cuts 62 inputs into bands and keeps the 14 strongest, most stable ones | [Stage 4](docs/04_binning_and_selection.md) |
 | 5. Choose the model | Runs a contest between six explainable models and picks a champion | [Stage 5](docs/05_choose_the_model.md) |
 | 6. Cut-off and value | Prices every possible cut-off and picks the one that earns the most | [Stage 6](docs/06_cutoff_and_value.md) |
+| 7. Dashboard and memo | Presents the result as a five-page Power BI dashboard and a short policy memo | [Stage 7](docs/07_dashboard_and_memo.md) |
 
 ## How it was done
 
@@ -33,7 +34,7 @@ Five rules run through every stage:
 - **Build on 2013-2014, test on 2015.** No 2015 loan helps choose a model, a setting or a cut-off.
 - **Only models a lender could deploy.** Every candidate gives an exact reason for each decision. The champion is a points table: gradient boosting restricted to one input per tree.
 - **Money comes from what loans actually did,** not from what a model predicted.
-- **Everything is tested.** The data work is SQL (DuckDB), the model fitting is Python, and 111 tests check the numbers, several by recomputing them a second way.
+- **Everything is tested.** The data work is SQL (DuckDB), the model fitting is Python, and 123 tests check the numbers, several by recomputing them a second way.
 
 Ranking quality is measured by Gini: 0 is a random ranking and 1 a perfect one.
 
@@ -113,39 +114,42 @@ A lender with cheap money should approve nearly everyone LendingClub approved. A
 
 **How often to revisit it.** Every time a new quarter of outcomes comes in. The score's ranking can be trusted for longer than its predicted bad rates, and 2015 needed a stricter line than 2013-2014 suggested.
 
+## Dashboard and policy memo
+
+- **[Policy memo](docs/policy_memo.md).** A short memo for a credit committee: the recommendation, what it is worth, the risks and what to monitor.
+- **Power BI dashboard** (`dashboard/lending_club_policy.pbix`). Two sliders, one for the cut-off and one for the cost of funds, reprice the policy on the spot, so a lender can put in its own cost of money. It has five pages:
+
+| Page | Question it answers |
+|---|---|
+| Summary | Where should the approve or decline line go, and what is it worth? |
+| Risk ranking | Does the score rank risk as well as LendingClub's own grade? |
+| Policy simulator | What happens when the cut-off or the cost of funds moves? |
+| 2015 check | Does the cut-off pay in every quarter, and not just in total? |
+| Score band detail | Who is in one score band, and does it pay? |
+
+![The Summary page of the dashboard at the Stage 6 policy](reports/figures/dashboard_summary.png)
+
+At the Stage 6 policy the dashboard shows the figures above: $45.4M of net profit on 2015 loans, 10,520 loans declined and $6.8M gained. Moving the cut-off to 555 shows the $15.8M that hindsight would have earned. All five pages are in [`dashboard/lending_club_policy.pdf`](dashboard/lending_club_policy.pdf) for readers without Power BI, and [Stage 7](docs/07_dashboard_and_memo.md) describes the pages, the data model and the measures.
+
 ## Limits
 
 - **Only loans LendingClub approved are in the data,** so the policy can only tighten. It says nothing about applicants who were turned away.
 - **The 4% cost of funds is assumed.** [Stage 6](docs/06_cutoff_and_value.md) shows the answer from 0% to 6%.
 - **Declining is the only action modelled.** Re-pricing the weakest loans is not.
 
-## Run it
+## Reproducing the results
 
-Download the data from Kaggle (`wordsforthewise/lending-club`) and place it at `Data/accepted_2007_to_2018Q4.csv.gz`. Then:
-
-```
-pip install -r requirements.txt
-python src/run_stage1.py
-python src/run_stage2.py
-python src/run_stage3.py
-python src/run_stage4.py
-python src/run_stage5.py
-python src/run_stage6.py
-pytest
-```
-
-`python src/run_stage1.py --reuse-raw` skips reloading the raw file on later runs.
+The whole analysis rebuilds from the raw file, the Kaggle dataset `wordsforthewise/lending-club`, placed at `Data/accepted_2007_to_2018Q4.csv.gz`. Each stage has one entry script, `src/run_stage1.py` to `src/run_stage7.py`, run in that order, and `pytest` then runs all 123 tests. Library versions are pinned in `requirements.txt`.
 
 ## Repository layout
 
 ```
-docs/       one page per stage: method, decisions, results and checks
-sql/        01 to 13, run in order by the stage scripts (07, 08 and 11 are generated)
-src/        run_stage1.py to run_stage6.py, model code and chart code
-tests/      test_stage1.py to test_stage6.py
+docs/       one page per stage: method, decisions, results and checks; the policy memo
+sql/        01 to 14, run in order by the stage scripts (07, 08 and 11 are generated)
+src/        run_stage1.py to run_stage7.py, model code and chart code
+tests/      test_stage1.py to test_stage7.py
+dashboard/  the Power BI report, a PDF of its pages, its measures and its theme
 config/     column_labels.csv, the hand-assigned label for each raw column
 reports/    generated tables and charts
 Data/       raw and processed data (not in Git)
 ```
-
-Still to come: a Power BI dashboard and a one-page policy memo.
